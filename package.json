@@ -1,0 +1,40 @@
+{
+  "name": "discourse",
+  "version": "0.2.2",
+  "description": "Hold a key, talk, and the text is typed for you. Local Parakeet speech recognition with a screen-edge glow.",
+  "author": "Luke Smith",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "main": "out/main/index.js",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build:app": "electron-vite build",
+    "icon": "node scripts/make-icon.mjs",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "build": "electron-vite build && electron-builder --win"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "^5.3.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "electron": "^45.3.3",
+    "electron-builder": "^26.18.0",
+    "electron-vite": "^6.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8"
+  },
+  "dependencies": {
+    "sherpa-onnx-node": "^2.0.4",
+    "uiohook-napi": "^1.5.5"
+  },
+  "engines": {
+    "node": ">=26"
+  }
+}

@@ -1,0 +1,30 @@
+name: Bug report
+description: Something doesn't work as it should
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Include what you expected instead, and any message shown in settings.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen?
+      description: Which app were you dictating into?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Discourse version
+      description: Listed under Windows Settings > Apps > Installed apps.
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Windows version, microphone and screens
+      placeholder: Windows 11 24H2, USB headset, two 1440p monitors

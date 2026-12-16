@@ -1,0 +1,27 @@
+appId: com.discourse.app
+productName: Discourse
+directories:
+  output: dist
+files:
+  - out/**
+  - resources/**
+  - package.json
+# Native modules and their DLLs can't be loaded from inside the archive.
+asarUnpack:
+  - resources/**
+  - node_modules/sherpa-onnx-*/**
+  - node_modules/uiohook-napi/**
+# Licence texts have to travel with the installed app.
+extraFiles:
+  - LICENSE.md
+  - THIRD-PARTY-NOTICES.md
+  - licenses/**
+# The release workflow publishes, not electron-builder.
+publish: null
+win:
+  target: nsis
+  icon: resources/icon.ico
+nsis:
+  artifactName: ${productName}-Setup-${version}.${ext}
+  oneClick: false
+  allowToChangeInstallationDirectory: true
